@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &8427697810306625790
+--- !u!1001 &1839221867254648035
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -10,31 +10,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.6724468
+      value: 0.7919541
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0000000055068767
+      value: 0.000000008361894
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 14.524917
+      value: 0.50293744
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -4.3297806e-17
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -4.3297806e-17
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7071068
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.7071068
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
