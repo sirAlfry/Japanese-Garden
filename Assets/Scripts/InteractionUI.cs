@@ -56,8 +56,6 @@ namespace JapaneseGarden
         public void ShowInfo(string title, string body)
         {
             if (infoPanel == null) return;
-            // NB: non si puo' usare "infoTitle?.text = title" — in C# l'operatore
-            // di accesso condizionale non e' ammesso a sinistra di un assegnamento
             if (infoTitle != null) infoTitle.text = title;
             if (infoBody != null) infoBody.text = body;
             infoPanel.SetActive(true);

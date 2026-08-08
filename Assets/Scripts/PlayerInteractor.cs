@@ -60,9 +60,15 @@ namespace JapaneseGarden
 
         private void Awake()
         {
-            playerCamera ??= GetComponentInChildren<Camera>();
+            if (playerCamera == null)
+            {
+                playerCamera = GetComponentInChildren<Camera>();
+            }
 
-            playerCamera ??= Camera.main;
+            if (playerCamera == null)
+            {
+                playerCamera = Camera.main;
+            }
 
             if (playerCamera == null)
             {
