@@ -119,6 +119,57 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &11153777 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 985864692}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &11153778
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 11153777}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.53381735, y: 0.019772232, z: 0.5778182}
+  m_Center: {x: 0.000000014901159, y: 0.009886116, z: 0}
+--- !u!114 &11153779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 11153777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
+--- !u!1 &29728399 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1312311053}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &71796120 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 723246906}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &87693883
 GameObject:
   m_ObjectHideFlags: 0
@@ -256,11 +307,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8
+      value: -8.5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -313,7 +364,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 211926972}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 211926971}
   m_SourcePrefab: {fileID: 100100000, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
 --- !u!1001 &106191609
 PrefabInstance:
@@ -374,7 +431,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900119723}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 900119722}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
 --- !u!1 &107628189 stripped
 GameObject:
@@ -404,6 +467,67 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841864, y: 2.5985322, z: -0.0000004768373}
+--- !u!114 &107628194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 107628189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
+--- !u!1 &145047453 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cfcb07aa4e082bf4f9b703daf484737a, type: 3}
+  m_PrefabInstance: {fileID: 1037504786}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &145047454
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145047453}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 20, y: 0, z: 39}
+  m_Center: {x: 0, y: 0.240448, z: 0}
+--- !u!114 &145047455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145047453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: water
+  description: acqua di fiume
+  promptVerb: Osserva
+--- !u!1 &155842441 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1069863419}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &159186516
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -483,6 +607,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 727181675}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 727181676}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1001 &171205226
 PrefabInstance:
@@ -551,6 +678,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 455c54251c1283240816c56802b08eee, type: 3}
       insertIndex: -1
       addedObject: {fileID: 675001122}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 455c54251c1283240816c56802b08eee, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 675001123}
   m_SourcePrefab: {fileID: 100100000, guid: 455c54251c1283240816c56802b08eee, type: 3}
 --- !u!1001 &173898552
 PrefabInstance:
@@ -626,13 +756,67 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 673214537}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1291310564}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1291310563}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &173898553 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 173898552}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &211926970 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 04dd30b2b9cbac74db276043a7e87bb5, type: 3}
+  m_PrefabInstance: {fileID: 104356878}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &211926971
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211926970}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.06
+  m_Height: 1
+  m_Direction: 2
+  m_Center: {x: 0, y: 0.1, z: 0}
+--- !u!114 &211926972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211926970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5879986b1e4137d498ade6ca95500dbe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.PickupItem
+  displayName: katana
+  description: arma da taglio per combatimenti ravicinati
+  heldLocalEuler: {x: 0, y: 0, z: 0}
+  heldLocalOffset: {x: 0, y: 0, z: 0}
+  heldScaleMultiplier: 1
+  mass: 1.5
+  ignorePlayerCollision: 1
+  verboseLogging: 1
 --- !u!1001 &223756218
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -692,8 +876,55 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1650125931}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1650125930}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+--- !u!1 &278936120 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+  m_PrefabInstance: {fileID: 2112578458}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &278936121
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 278936120}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.19166505
+  m_Center: {x: 0, y: 0.15261334, z: 0}
+--- !u!114 &278936122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 278936120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: fiore di Loto
+  description: fiore di loto
+  promptVerb: Osserva
 --- !u!1001 &310445164
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -765,7 +996,51 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1158496812}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1158496813}
   m_SourcePrefab: {fileID: 100100000, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
+--- !u!1 &357482458 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 1233929208}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &357482459
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357482458}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5338174, y: 0.019772232, z: 0.5778183}
+  m_Center: {x: 0.000000014901161, y: 0.009886116, z: 0}
+--- !u!114 &357482460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357482458}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
 --- !u!1001 &371245428
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -844,7 +1119,13 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1190008066}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 628140300}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 628140299}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &371245429 stripped
 Transform:
@@ -878,6 +1159,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &381667838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 381667833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1068,7 +1364,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1527090390}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1527090389}
   m_SourcePrefab: {fileID: 100100000, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
 --- !u!1001 &430029585
 PrefabInstance:
@@ -1149,7 +1451,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1667076446}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1667076447}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+--- !u!1 &449235552 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1758995133}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &460414466
 GameObject:
   m_ObjectHideFlags: 0
@@ -1305,6 +1615,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &464852584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464852579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1 &473309231
 GameObject:
   m_ObjectHideFlags: 0
@@ -1511,6 +1836,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 870704166}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 870704167}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1001 &531110770
 PrefabInstance:
@@ -1591,6 +1919,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2135986824}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2135986825}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1 &532229507
 GameObject:
@@ -1798,6 +2129,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 810237502}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 810237503}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1001 &612012420
 PrefabInstance:
@@ -1878,6 +2212,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1212348908}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1212348909}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1001 &619284554
 PrefabInstance:
@@ -1953,13 +2290,60 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 945400818}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 819735802}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 819735801}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &619284555 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 619284554}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &628140298 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 371245428}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &628140299
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 628140298}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &628140300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 628140298}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1 &633101304 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -1988,6 +2372,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &633101309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 633101304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1 &664309678 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -2016,6 +2415,62 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &664309683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664309678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
+--- !u!1 &665020734 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+  m_PrefabInstance: {fileID: 1363323803}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &665020735
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 665020734}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.19166505
+  m_Center: {x: 0, y: 0.15261334, z: 0}
+--- !u!114 &665020736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 665020734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: fiore di Loto
+  description: fiore di loto
+  promptVerb: Osserva
 --- !u!1 &673214536
 GameObject:
   m_ObjectHideFlags: 0
@@ -2170,6 +2625,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8733429697405204941, guid: 455c54251c1283240816c56802b08eee, type: 3}
+--- !u!114 &675001123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675001118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Muro
+  description: muro di pietra
+  promptVerb: Osserva
 --- !u!1 &683356273 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -2198,6 +2668,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841872, y: 2.5985322, z: -0.00000047683744}
+--- !u!114 &683356278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683356273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1 &692675510
 GameObject:
   m_ObjectHideFlags: 0
@@ -2389,7 +2874,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 985458247}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 985458246}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
 --- !u!1001 &721911539
 PrefabInstance:
@@ -2450,7 +2941,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1586267169}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1586267168}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
 --- !u!1001 &723246906
 PrefabInstance:
@@ -2526,13 +3023,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1427728784}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 723246909}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 723246908}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &723246907 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 723246906}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &723246908
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 71796120}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &723246909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 71796120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1 &727181671 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -2561,6 +3100,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &727181676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727181671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1001 &762637768
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2644,6 +3198,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1018427604}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1018427605}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1001 &763401111
 PrefabInstance:
@@ -2719,7 +3276,13 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 532229508}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1450684397}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1450684396}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &763401112 stripped
 Transform:
@@ -2805,6 +3368,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 464852583}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 464852584}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1 &792032161 stripped
 GameObject:
@@ -2833,6 +3399,26 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6910449415779696141, guid: 6cc677a508760f04b92a7441768a9042, type: 3}
+--- !u!114 &792032166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 792032161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: earth
+  description: 'terra '
+  promptVerb: Osserva
+--- !u!23 &792032167 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 6cc677a508760f04b92a7441768a9042, type: 3}
+  m_PrefabInstance: {fileID: 1728158757}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &810237498 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
@@ -2860,6 +3446,62 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &810237503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810237498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
+--- !u!1 &819735800 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 619284554}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &819735801
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819735800}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509433, y: 0.90000004, z: 0.5509433}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &819735802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819735800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &829200573
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2939,7 +3581,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 107628193}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 107628194}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+--- !u!1 &832229223 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1246963076}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -3016,6 +3666,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &843973690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 843973685}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
 --- !u!1 &870704162 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
@@ -3043,6 +3708,62 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &870704167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 870704162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
+--- !u!1 &900119721 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 106191609}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &900119722
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900119721}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5338175, y: 0.019772232, z: 0.5778184}
+  m_Center: {x: 0.000000014901165, y: 0.009886116, z: 0}
+--- !u!114 &900119723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900119721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
 --- !u!1 &945400817
 GameObject:
   m_ObjectHideFlags: 0
@@ -3170,6 +3891,47 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &985458245 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 706939557}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &985458246
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 985458245}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5338174, y: 0.019772232, z: 0.5778183}
+  m_Center: {x: 0.000000014901161, y: 0.009886116, z: 0}
+--- !u!114 &985458247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 985458245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
 --- !u!1001 &985864692
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3229,7 +3991,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 11153779}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 11153778}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
 --- !u!1 &989935459
 GameObject:
@@ -3421,7 +4189,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1682117415}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1682117414}
   m_SourcePrefab: {fileID: 100100000, guid: b606f9375594b3a4783879556de0ae01, type: 3}
 --- !u!4 &1015949379 stripped
 Transform:
@@ -3461,6 +4235,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &1018427605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018427600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1001 &1027333669
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3535,7 +4324,13 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 692675511}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1987014871}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1987014870}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1027333670 stripped
 Transform:
@@ -3621,6 +4416,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1150000679}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1150000680}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1001 &1032987374
 PrefabInstance:
@@ -3701,6 +4499,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 843973689}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 843973690}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1001 &1035172350
 PrefabInstance:
@@ -3710,6 +4511,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 8616685848737228371, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      propertyPath: CinemachineCameraTarget
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_Name
       value: PlayerCapsule
@@ -3777,7 +4582,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8997996947095583982, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1015949379}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1868203461}
   m_SourcePrefab: {fileID: 100100000, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
 --- !u!1001 &1037504786
 PrefabInstance:
@@ -3842,8 +4650,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cfcb07aa4e082bf4f9b703daf484737a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 145047455}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cfcb07aa4e082bf4f9b703daf484737a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 145047454}
   m_SourcePrefab: {fileID: 100100000, guid: cfcb07aa4e082bf4f9b703daf484737a, type: 3}
+--- !u!1 &1065898760 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1304539638}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1068207328
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3903,7 +4722,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1340872226}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1340872225}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
 --- !u!1001 &1069863419
 PrefabInstance:
@@ -3979,13 +4804,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 460414467}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1069863422}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1069863421}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1069863420 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 1069863419}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1069863421
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 155842441}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.55094343, y: 0.90000004, z: 0.55094343}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1069863422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 155842441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &1090207637
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4065,6 +4932,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1419428785}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1419428786}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1001 &1133786544
 PrefabInstance:
@@ -4145,6 +5015,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 683356277}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 683356278}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1001 &1145273782
 PrefabInstance:
@@ -4225,6 +5098,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 633101308}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 633101309}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1 &1150000675 stripped
 GameObject:
@@ -4254,6 +5130,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &1150000680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1150000675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1 &1158496808 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
@@ -4281,6 +5172,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6990060088367560311, guid: 2649355856c60e145aad1cfb4d54f678, type: 3}
+--- !u!114 &1158496813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1158496808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Ponte
+  description: ponte di legno
+  promptVerb: Osserva
 --- !u!1001 &1169528533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4364,6 +5270,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3cb8e725192357c4cb1d1168a6ee96f0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1783330273}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3cb8e725192357c4cb1d1168a6ee96f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1783330274}
   m_SourcePrefab: {fileID: 100100000, guid: 3cb8e725192357c4cb1d1168a6ee96f0, type: 3}
 --- !u!1 &1177747971 stripped
 GameObject:
@@ -4392,6 +5301,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &1177747976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177747971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
 --- !u!1 &1190008065
 GameObject:
   m_ObjectHideFlags: 0
@@ -4546,6 +5470,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &1212348909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212348904}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
 --- !u!1001 &1233929208
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4605,8 +5544,55 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 357482460}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 357482459}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+--- !u!1 &1239407991 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+  m_PrefabInstance: {fileID: 1301574249}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &1239407992
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1239407991}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.23632646
+  m_Center: {x: 0, y: 0.1853162, z: 0}
+--- !u!114 &1239407993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1239407991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: fiore di Loto
+  description: fiore di loto
+  promptVerb: Osserva
 --- !u!1001 &1246963076
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4681,13 +5667,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 87693884}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1246963079}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1246963078}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1246963077 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 1246963076}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1246963078
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 832229223}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509434, y: 0.90000004, z: 0.5509434}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1246963079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 832229223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &1264336048
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4767,7 +5795,51 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 664309682}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 664309683}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+--- !u!1 &1291310562 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 173898552}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1291310563
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291310562}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1291310564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291310562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &1301574249
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4831,7 +5903,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1239407993}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1239407992}
   m_SourcePrefab: {fileID: 100100000, guid: b606f9375594b3a4783879556de0ae01, type: 3}
 --- !u!1001 &1304539638
 PrefabInstance:
@@ -4907,13 +5985,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 473309232}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1304539641}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1304539640}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1304539639 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 1304539638}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1304539640
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1065898760}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1304539641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1065898760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &1312311053
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4988,13 +6108,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 989935460}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1312311056}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1312311055}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1312311054 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 1312311053}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1312311055
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29728399}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1312311056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29728399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1 &1324485487
 GameObject:
   m_ObjectHideFlags: 0
@@ -5122,6 +6284,52 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &1340872224 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 1068207328}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1340872225
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1340872224}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5338176, y: 0.019772232, z: 0.57781845}
+  m_Center: {x: 0.000000014901167, y: 0.009886116, z: 0}
+--- !u!114 &1340872226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1340872224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
+--- !u!1 &1345311646 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1979471456}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1349031260 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -5150,6 +6358,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841855, y: 2.5985322, z: -0.0000004768371}
+--- !u!114 &1349031265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349031260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1001 &1363323803
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5213,7 +6436,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 665020736}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 665020735}
   m_SourcePrefab: {fileID: 100100000, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
 --- !u!1001 &1404505806
 PrefabInstance:
@@ -5294,6 +6523,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2007222436}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2007222437}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
 --- !u!1 &1419428781 stripped
 GameObject:
@@ -5322,6 +6554,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &1419428786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1419428781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
 --- !u!1 &1422996071
 GameObject:
   m_ObjectHideFlags: 0
@@ -5576,6 +6823,47 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &1442215336 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 1692366791}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1442215337
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442215336}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5338174, y: 0.019772232, z: 0.5778183}
+  m_Center: {x: 0.000000014901161, y: 0.009886116, z: 0}
+--- !u!114 &1442215338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442215336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
 --- !u!1001 &1448090727
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5655,7 +6943,51 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1349031264}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1349031265}
   m_SourcePrefab: {fileID: 100100000, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
+--- !u!1 &1450684395 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 763401111}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1450684396
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1450684395}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1450684397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1450684395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &1461926983
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5735,7 +7067,56 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2141925159}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2141925160}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!1 &1465524355 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 2009459763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1527090388 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+  m_PrefabInstance: {fileID: 410541707}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &1527090389
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1527090388}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.19166505
+  m_Center: {x: 0, y: 0.15261334, z: 0}
+--- !u!114 &1527090390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1527090388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: fiore di Loto
+  description: fiore di loto
+  promptVerb: Osserva
 --- !u!1001 &1558491445
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5799,8 +7180,96 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1696476282}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1696476281}
   m_SourcePrefab: {fileID: 100100000, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+--- !u!1 &1586267167 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 721911539}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1586267168
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586267167}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.53381747, y: 0.019772232, z: 0.57781833}
+  m_Center: {x: 0.000000014901163, y: 0.009886116, z: 0}
+--- !u!114 &1586267169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586267167}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
+--- !u!1 &1650125929 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+  m_PrefabInstance: {fileID: 223756218}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1650125930
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1650125929}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5338177, y: 0.019772232, z: 0.57781863}
+  m_Center: {x: 0.00000001490117, y: 0.009886116, z: 0}
+--- !u!114 &1650125931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1650125929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Loto
+  description: foglia di loto
+  promptVerb: Osserva
 --- !u!1 &1667076442 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -5829,6 +7298,114 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841864, y: 2.5985322, z: -0.0000004768373}
+--- !u!114 &1667076447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1667076442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
+--- !u!1 &1681404386
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1681404388}
+  - component: {fileID: 1681404387}
+  m_Layer: 0
+  m_Name: Boundaries
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1681404387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1681404386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861f1f296050c6543bd53f1b9fb2ffd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.BoundaryWalls
+  groundReference: {fileID: 792032167}
+  wallHeight: 12
+  wallThickness: 1
+  inset: 0.25
+  depthBelowGround: 3
+  enableFallSafety: 1
+  fallThresholdY: -30
+  player: {fileID: 704808645}
+--- !u!4 &1681404388
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1681404386}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1682117413 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+  m_PrefabInstance: {fileID: 1008014763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &1682117414
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1682117413}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.23632646
+  m_Center: {x: 0, y: 0.1853162, z: 0}
+--- !u!114 &1682117415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1682117413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: fiore di Loto
+  description: fiore di loto
+  promptVerb: Osserva
 --- !u!1001 &1692366791
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5888,8 +7465,55 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1442215338}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1442215337}
   m_SourcePrefab: {fileID: 100100000, guid: a2d743a04df78eb4cbf3d6fa79171bbb, type: 3}
+--- !u!1 &1696476280 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b606f9375594b3a4783879556de0ae01, type: 3}
+  m_PrefabInstance: {fileID: 1558491445}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &1696476281
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1696476280}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.23632646
+  m_Center: {x: 0, y: 0.1853162, z: 0}
+--- !u!114 &1696476282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1696476280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: fiore di Loto
+  description: fiore di loto
+  promptVerb: Osserva
 --- !u!1001 &1728158757
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5957,7 +7581,59 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6cc677a508760f04b92a7441768a9042, type: 3}
       insertIndex: -1
       addedObject: {fileID: 792032165}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6cc677a508760f04b92a7441768a9042, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 792032166}
   m_SourcePrefab: {fileID: 100100000, guid: 6cc677a508760f04b92a7441768a9042, type: 3}
+--- !u!1 &1740783922 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
+  m_PrefabInstance: {fileID: 1876062498}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &1740783923
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740783922}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.02
+  m_Height: 0.15
+  m_Direction: 2
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1740783924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740783922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5879986b1e4137d498ade6ca95500dbe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.PickupItem
+  displayName: shuriken
+  description: "arma da taglio da lancio, pu\xF2 essere utilizzata anche negli scontri
+    ravvicinati "
+  heldLocalEuler: {x: 0, y: 0, z: 0}
+  heldLocalOffset: {x: 0, y: 0, z: 0}
+  heldScaleMultiplier: 1
+  mass: 1.5
+  ignorePlayerCollision: 1
+  verboseLogging: 1
 --- !u!1001 &1758995133
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6032,13 +7708,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1422996072}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1758995136}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1758995135}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1758995134 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 1758995133}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1758995135
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 449235552}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1758995136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 449235552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &1774320993
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6175,6 +7893,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 381667837}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 381667838}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1 &1783330269 stripped
 GameObject:
@@ -6203,6 +7924,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7925732403173848937, guid: 3cb8e725192357c4cb1d1168a6ee96f0, type: 3}
+--- !u!114 &1783330274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1783330269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Dojo
+  description: luogo di allenamento delle arti marziali
+  promptVerb: Osserva
 --- !u!1 &1835507620
 GameObject:
   m_ObjectHideFlags: 0
@@ -6357,6 +8093,49 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &1838954034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838954029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
+--- !u!1 &1868203460 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+  m_PrefabInstance: {fileID: 1035172350}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1868203461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868203460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86b6ba4498307ae498ad08ce220e5146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.PlayerInteractor
+  playerCamera: {fileID: 0}
+  interactRange: 3.5
+  interactMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  holdPoint: {fileID: 0}
+  holdDistance: 0.75
+  holdHeight: -0.25
+  dropImpulse: 2.5
+  ui: {fileID: 0}
+  verboseLogging: 1
 --- !u!1001 &1876062498
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6367,11 +8146,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.5
+      value: -9
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6420,7 +8199,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1740783924}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1740783923}
   m_SourcePrefab: {fileID: 100100000, guid: a6d3be3c00abd8d41b0b2095b8689277, type: 3}
 --- !u!1001 &1978317520
 PrefabInstance:
@@ -6501,6 +8286,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1838954033}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1838954034}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1001 &1979471456
 PrefabInstance:
@@ -6576,13 +8364,96 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1324485488}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1979471459}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1979471458}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &1979471457 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 1979471456}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1979471458
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1345311646}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509435, y: 0.90000004, z: 0.5509435}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1979471459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1345311646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
+--- !u!1 &1987014869 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+  m_PrefabInstance: {fileID: 1027333669}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1987014870
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1987014869}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509434, y: 0.90000004, z: 0.5509434}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &1987014871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1987014869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1 &2007222432 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0a57bb65aa7c0024a8ebab294cc6313c, type: 3}
@@ -6611,6 +8482,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841858, y: 2.5985322, z: -0.00000047683716}
+--- !u!114 &2007222437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2007222432}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1001 &2009459763
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6685,13 +8571,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1835507621}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2009459766}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2009459765}
   m_SourcePrefab: {fileID: 100100000, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
 --- !u!4 &2009459764 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f9a17e86a5f3e794fa5399f588bf1f53, type: 3}
   m_PrefabInstance: {fileID: 2009459763}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &2009459765
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1465524355}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5509434, y: 0.90000004, z: 0.5509434}
+  m_Center: {x: 0, y: 0.45000002, z: 0}
+--- !u!114 &2009459766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1465524355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Lanterna
+  description: oggetto che emana luce
+  promptVerb: Osserva
 --- !u!1001 &2112578458
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6755,7 +8683,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 278936122}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 278936121}
   m_SourcePrefab: {fileID: 100100000, guid: ab1a266e8eafa114aa3493eef4a6ec7b, type: 3}
 --- !u!1001 &2123760681
 PrefabInstance:
@@ -6836,6 +8770,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1177747975}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1177747976}
   m_SourcePrefab: {fileID: 100100000, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
 --- !u!1 &2135986820 stripped
 GameObject:
@@ -6865,6 +8802,21 @@ CapsuleCollider:
   m_Height: 5.1970644
   m_Direction: 1
   m_Center: {x: 0.00000023841864, y: 2.5985322, z: -0.0000004768373}
+--- !u!114 &2135986825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135986820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Albero
+  description: albero di ciliegio in fiore
+  promptVerb: Osserva
 --- !u!1 &2141925155 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
@@ -6892,6 +8844,21 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4199401309831131938, guid: 6d0ba7fe5dcb6f6449604d58fe6e7b08, type: 3}
+--- !u!114 &2141925160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141925155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a663870c04158eb49b64ebf2d88d41c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JapaneseGarden.ObservableObject
+  displayName: Roccia
+  description: roccia
+  promptVerb: Osserva
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -6954,3 +8921,4 @@ SceneRoots:
   - {fileID: 723246906}
   - {fileID: 1304539638}
   - {fileID: 1035172350}
+  - {fileID: 1681404388}

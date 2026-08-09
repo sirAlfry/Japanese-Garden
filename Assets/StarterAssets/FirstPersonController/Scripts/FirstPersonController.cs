@@ -130,7 +130,6 @@ namespace StarterAssets
 			if (existing != null)
 			{
 				CinemachineCameraTarget = existing.gameObject;
-				Debug.Log("[FirstPersonController] CinemachineCameraTarget riagganciato a PlayerCameraRoot.", this);
 				return;
 			}
 
@@ -152,8 +151,6 @@ namespace StarterAssets
 				_mainCamera.transform.localPosition = Vector3.zero;
 				_mainCamera.transform.localRotation = Quaternion.identity;
 			}
-
-			Debug.LogWarning("[FirstPersonController] PlayerCameraRoot mancante: ricreato automaticamente ad altezza " + eyeHeight + ".", this);
 		}
 
 		private void Update()

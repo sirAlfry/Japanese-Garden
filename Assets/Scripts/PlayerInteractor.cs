@@ -72,8 +72,9 @@ namespace JapaneseGarden
 
             if (playerCamera == null)
             {
-                Debug.LogError("[PlayerInteractor] Nessuna camera trovata: " +
-                               "assegnala manualmente nell'Inspector.", this);
+                // senza camera il raycast non ha origine: disattiviamo il componente
+                // invece di generare eccezioni a ogni frame. Se dovesse capitare,
+                // assegna la camera manualmente nel campo Player Camera
                 enabled = false;
                 return;
             }
