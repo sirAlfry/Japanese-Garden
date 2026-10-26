@@ -224,3 +224,9 @@ Instant Clean, LoopTools.
 Progetto completo: modellazione, texturing, materiali, illuminazione, gameplay e audio.
 
 **Autore** — De Donno Alfredo
+
+---
+
+## Licenza
+
+Distribuito con licenza **MIT** — vedi il file [LICENSE](LICENSE) per il testo completo.
