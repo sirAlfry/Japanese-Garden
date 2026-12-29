@@ -1,10 +1,16 @@
 # Giardino Giapponese Low Poly
 
-Ambientazione giapponese in stile Low Poly del periodo Edo, esplorabile in prima persona.
-Progetto per il corso di **Sistemi di Realtà Virtuale** — Dipartimento di Informatica.
+> 🇬🇧 **In short:** a low poly Japanese garden from the Edo period, explorable in first person. Cross the
+> stone bridge, look around the dojo, pick up a katana and shuriken. Built with Unity 6 (URP) and C#,
+> modeled in Blender, with fully original music and sound.
+
+Attraversa il ponte in pietra, scopri il dojo tra i ciliegi in fiore, raccogli una katana: un giardino
+giapponese del periodo Edo in stile low poly, da esplorare in prima persona.
 
 Applicazione **desktop standalone per Windows**, sviluppata in **Unity 6.4** con Universal Render
 Pipeline. Modellazione in Blender, texture in GIMP, musica in MuseScore Studio, suoni in Audacity.
+
+Realizzato per il corso di **Sistemi di Realtà Virtuale**, Dipartimento di Informatica.
 
 ---
 
