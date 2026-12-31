@@ -169,3 +169,6 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Le immagini del README restano file normali, fuori da Git LFS
+docs/*.jpg -filter -diff -merge -text

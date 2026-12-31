@@ -1,5 +1,7 @@
 # Giardino Giapponese Low Poly
 
+![Ponte sullo stagno con ninfee, lanterne accese e muro in pietra](docs/01-ponte.jpg)
+
 > 🇬🇧 **In short:** a low poly Japanese garden from the Edo period, explorable in first person. Cross the
 > stone bridge, look around the dojo, pick up a katana and shuriken. Built with Unity 6 (URP) and C#,
 > modeled in Blender, with fully original music and sound.
@@ -7,10 +9,14 @@
 Attraversa il ponte in pietra, scopri il dojo tra i ciliegi in fiore, raccogli una katana: un giardino
 giapponese del periodo Edo in stile low poly, da esplorare in prima persona.
 
-Applicazione **desktop standalone per Windows**, sviluppata in **Unity 6.4** con Universal Render
+Applicazione **desktop standalone per Windows**, sviluppata in **Unity 6.7** con Universal Render
 Pipeline. Modellazione in Blender, texture in GIMP, musica in MuseScore Studio, suoni in Audacity.
 
 Realizzato per il corso di **Sistemi di Realtà Virtuale**, Dipartimento di Informatica.
+
+| Lanterna | Fiori di loto | Rocce e ciliegio |
+|---|---|---|
+| ![Lanterna accesa accanto al muro](docs/02-lanterna.jpg) | ![Fiori di loto e ninfee sullo stagno](docs/03-loto.jpg) | ![Lanterna tra i massi, sotto un ciliegio](docs/04-rocce.jpg) |
 
 ---
 
@@ -63,7 +69,7 @@ la visuale; gli elementi architettonici aprono un pannello con nome e descrizion
 
 ## Come aprire il progetto
 
-Serve **Unity 6.4** (6000.4.0f1) o superiore.
+Serve **Unity 6.7** (6000.7.1f1) o superiore.
 
 ```bash
 git clone https://github.com/sirAlfry/Japanese-Garden.git
@@ -80,7 +86,7 @@ richiedere qualche minuto.
 
 | Voce | Valore |
 |---|---|
-| `Project Settings > Player > Active Input Handling` | *Input System Package (New)* o *Both* |
+| `Project Settings > Player > Active Input Handling` | *Input System Package (New)* |
 | `Project Settings > Player > Color Space` | Linear |
 | `Project Settings > XR Plug-in Management` | Nessun provider attivo (build desktop) |
 
@@ -146,7 +152,7 @@ oggetti diversi e il Tiling nei material resta a 1,1.
 
 Le superfici a colori piatti low poly traggono poco beneficio dalla global illumination indiretta, e il
 baking avrebbe richiesto un secondo canale UV dedicato alle lightmap. La scena usa quindi solo
-illuminazione dinamica: una Directional Light e una Point Light nella lanterna, con post-processing via
+illuminazione dinamica: una Directional Light e una Point Light in ogni lanterna, con post-processing via
 Volume URP (Tonemapping, Bloom, Color Adjustments, White Balance, Vignette).
 
 Gli oggetti fissi restano marcati **Batching Static** per lo Static Batching, che è indipendente dal
@@ -213,7 +219,7 @@ in Unity.
 
 | Strumento | Impiego |
 |---|---|
-| **Unity 6.4** (URP) | Integrazione, materiali, illuminazione, gameplay |
+| **Unity 6.7** (URP) | Integrazione, materiali, illuminazione, gameplay |
 | **Blender 5.1** | Modellazione, UV, export FBX |
 | **GIMP 3.2** | Texture (Base Color, Roughness, Normal) |
 | **MuseScore Studio 4** | Composizione musicale |
